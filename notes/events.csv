@@ -11,3 +11,4 @@ start;stop;parameter;depth;comments
 20250724 08:00:00;20250724 08:44:00;pH;;Values too low
 20250314 13:55:00;20250314 14:46:00;sat;;Values are too low
 20200825 12:22:29;20200929 12:22:29;sat,DO_mg;75-97;Abrupt change of oxygen at high depth
+20260902 09:04:00;20260902 09:04:00;Turb;0.575-0.764;High peak at the surface - anomaly
