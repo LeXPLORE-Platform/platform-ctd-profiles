@@ -66,3 +66,4 @@ start;stop;parameter;depth;comments
 20200916 11:11:29;20200916 11:11:29;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-2.919-3.521;Profiling issue, went down and up again
 20200807 12:00:24;20200807 12:00:24;pH;-1.691-1.361;Anomaly at surface
 20200805 08:31:40;20200805 08:31:40;Turb,pH;-1.951-1.085;Anomaly at surface
+20200720 09:34:09;20200720 09:34:09;Turb,pH;-1.33-0.945;Anomaly at surface
