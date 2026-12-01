@@ -16,3 +16,4 @@ start;stop;parameter;depth;comments
 20221006 09:07:55;20221006 09:07:55;Turb,pH;-1.63-1.301;Anomaly at surface
 20260911 07:53:10;20260911 07:53:10;Chl_A,Turb;5.677e-3-1.138;Anomaly at the surface
 20261001 10:51:30;20261001 10:51:30;Turb;1.273-2.668;Anomaly at the surface
+20251016 08:17:57;20260120 10:22:34;pH;-6.106-113.085;Aberrant values for the entire period, maybe wrong calibration
