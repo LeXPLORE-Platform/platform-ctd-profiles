@@ -86,3 +86,4 @@ start;stop;parameter;depth;comments
 20261103 10:27:00;20261103 10:27:00;Cond,Chl_A,Turb,pH,sat,DO_mg;-1.808-1.364;spike at the surface
 20241015 08:33:00;20241015 08:33:00;Cond;27.693-29.289;spike
 20240516 18:19:00;20240516 18:19:00;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-0.149-9.257;profile too shallow, only 8 m
+20221107 12:07:00;20221107 12:07:00;Cond,Chl_A,Turb;-0.288-2.191;Surface
