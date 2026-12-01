@@ -88,3 +88,4 @@ start;stop;parameter;depth;comments
 20240516 18:19:00;20240516 18:19:00;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-0.149-9.257;profile too shallow, only 8 m
 20221107 12:07:00;20221107 12:07:00;Cond,Chl_A,Turb;-0.288-2.191;Surface
 20221102 12:04:00;20221102 12:04:00;Cond,Turb;-1.102-1.669;surface anomaly
+20221025 09:51:00;20221025 09:51:00;Cond,pH;-2.092-1.813;surface anomaly
