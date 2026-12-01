@@ -228,3 +228,4 @@ start;stop;parameter;depth;comments
 20200320 00:55:00;20200320 00:55:00;Chl_A,Turb,pH;107.67-110.497;Spike at bottom
 20200220 21:13:00;20200220 21:13:00;Turb;2.926-4.374;Spike
 20200220 08:19:00;20200220 08:19:00;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;107.098-110.484;Spike
+20260210 13:05:00;20260210 13:05:00;Turb,pH,sat,DO_mg;-1.041-1.205;Anomaly at surface
