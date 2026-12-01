@@ -53,3 +53,4 @@ start;stop;parameter;depth;comments
 20220308 09:50:21;20220308 09:50:21;Turb,pH,sat,DO_mg;-1.552-1.72;Anomaly at surface
 20220303 09:40:04;20220303 09:40:04;Cond,pH,sat,DO_mg;-1.106-1.849;Anomaly at surface
 20211116 01:53:18;20211116 01:53:18;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-0.141-1.091;strange pattern near surface
+20211109 15:21:38;20211109 15:21:38;Cond,Chl_A,Turb,pH,sat,DO_mg;-1.517-1.56;Anomaly at surface
