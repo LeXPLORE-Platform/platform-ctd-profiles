@@ -75,3 +75,4 @@ start;stop;parameter;depth;comments
 20200221 08:08:03;20200221 08:08:03;pH;-2.164-1.221;Anomaly at surface
 20200221 05:03:18;20200221 05:03:18;pH;-1.797-1.112;Anomaly at surface
 20200221 03:02:44;20200221 03:02:44;Turb,pH;-1.86-0.956;Anomaly at surface
+20200221 02:01:52;20200221 02:01:52;Cond,Turb,pH,sat,DO_mg;-2.367-1.013;Anomaly at surface
