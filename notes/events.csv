@@ -84,3 +84,4 @@ start;stop;parameter;depth;comments
 20200131 10:10:00;20200131 10:10:00;pH;-3.636-115.363;Entire profile is aberant
 20200108 09:53:00;20200108 09:53:00;pH;-1.434-1.474;Anomaly at surface
 20261103 10:27:00;20261103 10:27:00;Cond,Chl_A,Turb,pH,sat,DO_mg;-1.808-1.364;spike at the surface
+20241015 08:33:00;20241015 08:33:00;Cond;27.693-29.289;spike
