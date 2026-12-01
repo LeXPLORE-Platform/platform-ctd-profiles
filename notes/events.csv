@@ -232,3 +232,4 @@ start;stop;parameter;depth;comments
 20260121 12:13:00;20260121 12:13:00;sat,DO_mg;-1.84-112.215;Nearly constant values looks different from prior and next profile
 20250616 11:17:00;20250616 11:17:00;sat,DO_mg;-2.495-1.253;Anomaly at the surface
 20230913 09:10:00;20230913 09:10:00;pH,sat,DO_mg;106.286-114.779;Anomaly at bottom
+20220510 09:15:00;20220510 09:15:00;sat,DO_mg;-3.421-117.621;Entire profile looks strange
