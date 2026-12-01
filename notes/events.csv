@@ -235,3 +235,4 @@ start;stop;parameter;depth;comments
 20220510 09:15:00;20220510 09:15:00;sat,DO_mg;-3.421-117.621;Entire profile looks strange
 20220420 10:51:00;20220420 10:51:00;sat,DO_mg;-0.23-114.516;Entire profile looks strange
 20220809 10:37:35;20220809 10:37:35;pH;-0.541-0.864;Anomaly at surface
+20250130 09:47:12;20250130 09:47:12;Chl_A;22.714-24.436;Spike anomaly
