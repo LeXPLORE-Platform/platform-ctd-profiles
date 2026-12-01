@@ -167,3 +167,4 @@ start;stop;parameter;depth;comments
 20250220 11:11:00;20250220 11:11:00;Chl_A;14.308-15.757;Spike
 20250211 09:48:00;20250211 09:48:00;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-1.358-1.39;spike at surface
 20250207 12:22:00;20250207 12:22:00;Chl_A;9.8-11.614;Spike
+20250207 12:22:00;20250207 12:22:00;Turb;75.459-76.91;Spike
