@@ -34,3 +34,4 @@ start;stop;parameter;depth;comments
 20230110 13:54:58;20230110 13:54:58;pH;-1.245-1.143;Anomaly at surface
 20230106 12:33:38;20230106 12:33:38;Chl_A,Turb,pH,sat,DO_mg;-0.539-1.423;Anomaly at surface
 20221120 10:36:14;20221120 10:36:14;pH;-4.664-103.529;The whole profile is too acidic and does not fit with the previous and next profile
+20220819 10:10:42;20220819 10:10:42;Turb,pH;-0.271-0.972;Anomaly at surface
