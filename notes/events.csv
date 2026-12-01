@@ -57,3 +57,4 @@ start;stop;parameter;depth;comments
 20210511 06:39:14;20210511 06:39:14;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;25.471-30.572;Depth anomaly in profie
 20210427 08:03:06;20210427 08:03:06;pH;-1.276-1.121;Anomaly at surface
 20210212 09:32:20;20210212 09:32:20;Temp,pH;-0.96-3.946;Anomaly at surface
+20210205 08:42:39;20210205 08:42:39;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-1.063-1.792;Anomaly at surface
