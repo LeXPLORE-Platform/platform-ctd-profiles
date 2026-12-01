@@ -91,3 +91,4 @@ start;stop;parameter;depth;comments
 20221025 09:51:00;20221025 09:51:00;Cond,pH;-2.092-1.813;surface anomaly
 20221019 11:40:00;20221019 11:40:00;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-2.122-1.216;Anomaly at surface
 20221012 07:58:00;20221012 07:58:00;Cond,Chl_A,Turb,pH;-0.57-1.313;Anomaly at surface
+20211029 09:53:00;20211029 09:53:00;Cond,pH,sat,DO_mg;-3.251-1.523;anomaly at surface
