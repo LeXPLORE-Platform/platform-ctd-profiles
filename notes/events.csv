@@ -31,3 +31,4 @@ start;stop;parameter;depth;comments
 20230316 09:11:30;20230316 09:11:30;Turb,pH;-1.803-1.855;anomaly at surface
 20230302 10:36:03;20230302 10:36:03;Temp,Turb,pH,sat,DO_mg;-1.512-1.713;Anomaly at the surface
 20230207 10:12:02;20230207 10:12:02;Temp,pH,sat,DO_mg;-2.05-2.634;Anomaly at surface
+20230110 13:54:58;20230110 13:54:58;pH;-1.245-1.143;Anomaly at surface
