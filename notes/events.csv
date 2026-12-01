@@ -20,3 +20,4 @@ start;stop;parameter;depth;comments
 20240321 09:18:27;20240321 09:18:27;pH;-1.623-1.617;anomaly at surface
 20240201 11:15:03;20240201 11:15:03;Chl_A,Turb,pH;-0.832-1.29;Anomaly at surface
 20231214 09:48:37;20231214 09:48:37;pH;-0.279-8.05;Sensor not equilibrated
+20231108 11:52:16;20231108 11:52:16;pH;-0.342-3.549;Sensor not equilibrated long enough at the surface
