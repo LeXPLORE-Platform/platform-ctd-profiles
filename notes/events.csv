@@ -60,3 +60,4 @@ start;stop;parameter;depth;comments
 20210205 08:42:39;20210205 08:42:39;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-1.063-1.792;Anomaly at surface
 20210126 08:51:50;20210126 08:51:50;pH;-0.499-3.977;Sensor not equilibrated
 20210121 11:09:47;20210121 11:09:47;Temp,Cond,Chl_A,Turb,pH,sat,DO_mg,rho,pt,prho,thorpe,SALIN;-1.501-1.301;Anomaly at surface
+20201126 11:10:53;20201126 11:10:53;Cond,Turb,pH,sat,DO_mg;-0.18-1.368;Anomaly at surface
