@@ -234,3 +234,4 @@ start;stop;parameter;depth;comments
 20230913 09:10:00;20230913 09:10:00;pH,sat,DO_mg;106.286-114.779;Anomaly at bottom
 20220510 09:15:00;20220510 09:15:00;sat,DO_mg;-3.421-117.621;Entire profile looks strange
 20220420 10:51:00;20220420 10:51:00;sat,DO_mg;-0.23-114.516;Entire profile looks strange
+20220809 10:37:35;20220809 10:37:35;pH;-0.541-0.864;Anomaly at surface
